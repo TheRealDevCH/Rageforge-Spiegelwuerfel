@@ -1,0 +1,25 @@
+{
+  "$comment": "Version index for the Rageforge Mirror Cube. The website reads this as a fallback and uses the GitHub Releases API as the primary source. Newest version first.",
+  "repository": "TheRealDevCH/Rageforge-Spiegelwuerfel",
+  "latest": "v0.1.0",
+  "versions": [
+    {
+      "version": "v0.1.0",
+      "released": "2026-08-16",
+      "minecraft": "26.2",
+      "loader": "Fabric 0.19+",
+      "java": "25+",
+      "channel": "release",
+      "files": [
+        "mods/mirror-0.3.0-rageforge+26.2.jar",
+        "mods/rageforge-0.1.0+26.2.jar"
+      ],
+      "changes": [
+        "First public release of the Mirror Cube (all six faces reflective)",
+        "Rageforge creative tab",
+        "Configurable performance budget via config/mirror.json",
+        "Sodium compatible; Iris unsupported"
+      ]
+    }
+  ]
+}
